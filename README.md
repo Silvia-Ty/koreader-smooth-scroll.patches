@@ -5,7 +5,7 @@ Unofficial user patch for [KOReader](https://github.com/koreader/koreader): smoo
 ## What it does
 
 - **Live scrolling:** in scrollable areas (KOReader's `ScrollableContainer`, for example the manga details window of the Rakuyomi plugin), the content follows your finger while you drag. Without the patch it only jumps when you lift the finger.
-- **Inertia:** after a flick the content keeps gliding and slows down. Touching the screen stops it. It can be switched on and off under Settings (menu entry "Inertial scrolling in lists and windows", on by default).
+- **Inertia:** after a flick the content keeps gliding and slows down. Touching the screen stops it. It can be switched on and off with the checkbox "Inertial scrolling in lists and windows" at the bottom of the Settings tab (gear icon), in the file browser and in the reader (on by default; the entry is in English).
 - **No accidental closing:** quick back-and-forth strokes ("multiswipe") over a scrollable area are swallowed, so windows that close on a multiswipe stay open.
 - **Books on LCD screens:** on devices that are not E-Ink, the patch turns off KOReader's "low pan rate" so that scrolling a book in continuous mode updates 30 times per second instead of twice per second.
 
